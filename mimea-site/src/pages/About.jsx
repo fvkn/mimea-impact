@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import { Mail, Linkedin } from 'lucide-react';
+import MimeaName from '../components/MimeaName';
 
 const About = () => {
   const { t } = useTranslation();
@@ -33,8 +33,10 @@ const About = () => {
         </div>
       </section>
 
+      <MimeaName full />
+
       {/* Mission & Values */}
-      <section className="py-16 bg-[#F9F8F4]">
+      <section className="py-16 bg-white">
         <div className="container mx-auto px-6 max-w-6xl">
           <div className="grid md:grid-cols-2 gap-12">
             {/* Mission */}
@@ -72,14 +74,14 @@ const About = () => {
       </section>
 
       {/* Board Section */}
-      <section className="py-16 bg-white">
+      <section className="py-16 bg-[#F9F8F4]">
         <div className="container mx-auto px-6 max-w-4xl">
           <h2 className="text-4xl font-bold text-[#2C4A3B] mb-4">{t('about.board')}</h2>
           <p className="text-gray-600 mb-10">{t('about.boardIntro')}</p>
 
           <div className="grid md:grid-cols-3 gap-8">
             {/* President */}
-            <div className="bg-[#F9F8F4] p-6 rounded-lg border-l-4 border-[#D4A056]">
+            <div className="bg-white p-6 rounded-lg border-l-4 border-[#D4A056]">
               <h3 className="text-xl font-bold text-[#2C4A3B] mb-2">
                 {t('about.boardMembers.president')}
               </h3>
@@ -89,7 +91,7 @@ const About = () => {
             </div>
 
             {/* Member 1 */}
-            <div className="bg-[#F9F8F4] p-6 rounded-lg">
+            <div className="bg-white p-6 rounded-lg">
               <h3 className="text-xl font-bold text-[#2C4A3B] mb-2">
                 {t('about.boardMembers.member1')}
               </h3>
@@ -99,7 +101,7 @@ const About = () => {
             </div>
 
             {/* Member 2 */}
-            <div className="bg-[#F9F8F4] p-6 rounded-lg">
+            <div className="bg-white p-6 rounded-lg">
               <h3 className="text-xl font-bold text-[#2C4A3B] mb-2">
                 {t('about.boardMembers.member2')}
               </h3>
@@ -112,7 +114,7 @@ const About = () => {
       </section>
 
       {/* Project Team Section */}
-      <section className="py-16 bg-[#F9F8F4]">
+      <section className="py-16 bg-white">
         <div className="container mx-auto px-6 max-w-4xl">
           <h2 className="text-4xl font-bold text-[#2C4A3B] mb-4">{t('about.team')}</h2>
           <p className="text-gray-600 mb-12">{t('about.teamIntro')}</p>

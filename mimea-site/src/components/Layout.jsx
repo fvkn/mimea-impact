@@ -1,7 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { Leaf, Menu, X, Languages, Mail, Heart } from 'lucide-react';
+import { Leaf, Menu, X, Languages, Mail, Heart, Instagram } from 'lucide-react';
+
+const INSTAGRAM_URL = 'https://www.instagram.com/mimea_impact/';
 import useSEO from '../hooks/useSEO';
 
 const COLORS = {
@@ -114,6 +116,17 @@ const Layout = ({ children }) => {
               )}
             </div>
 
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#2C4A3B] hover:text-ochre transition-colors duration-300 p-2 rounded-lg hover:bg-ochre/10"
+              aria-label="Instagram @mimea_impact"
+              title="@mimea_impact"
+            >
+              <Instagram size={18} />
+            </a>
+
             <Link to="/support" className="bg-ochre text-white px-6 py-2.5 rounded-lg text-sm font-bold flex items-center gap-2 shadow-lg shadow-ochre/40 hover:opacity-90 hover:shadow-xl transition-all duration-300 transform hover:scale-105">
               <Heart size={16} className="fill-white" />
               {t('nav.support')}
@@ -139,6 +152,16 @@ const Layout = ({ children }) => {
             <button onClick={() => { changeLanguage('en'); setIsMenuOpen(false); }} className={`px-4 py-2 rounded-lg ${i18n.language === 'en' ? 'bg-ochre text-white' : 'bg-gray-100'}`}>EN</button>
           </div>
           <Link to="/support" onClick={() => setIsMenuOpen(false)} className="bg-ochre text-white px-8 py-3 rounded-lg font-bold flex items-center gap-2 shadow-lg"><Heart size={18} className="fill-white" />{t('nav.support')}</Link>
+          <a
+            href={INSTAGRAM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => setIsMenuOpen(false)}
+            className="flex items-center gap-2 text-forest font-semibold"
+          >
+            <Instagram size={20} />
+            @mimea_impact
+          </a>
         </div>
       )}
 
@@ -156,9 +179,19 @@ const Layout = ({ children }) => {
               <p className="text-sm opacity-80 mb-6 max-w-md leading-relaxed whitespace-pre-line">
                 {t('footer.description')}
               </p>
-              <p className="text-sm opacity-60 whitespace-pre-line">
+              <p className="text-sm opacity-60 whitespace-pre-line mb-5">
                 {t('footer.address')}
               </p>
+              <a
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-white/80 hover:text-ochre transition-colors"
+                aria-label="Instagram @mimea_impact"
+              >
+                <Instagram size={18} />
+                @mimea_impact
+              </a>
             </div>
 
             <div>

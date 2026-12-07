@@ -9,180 +9,299 @@
     "contact": "Contact"
   },
   "hero": {
-    "title": "Sustainable development through local value creation in Kenya",
-    "subtitle": "We promote climate-resilient livelihoods, food security and nature conservation through integrated, community-led projects",
+    "title": "A farm that trains",
+    "subtitle": "At the Vuka Mama Learning Farm in Hademu, one of Kenya's poorest regions, single mothers learn organic farming, nutrition and entrepreneurship. Knowledge becomes income.",
     "cta1": "Discover the projects",
     "cta2": "Donate now"
   },
   "stats": {
-    "households": "People reached",
-    "schools": "Women empowered",
-    "projects": "Fundable projects",
-    "years": "Programme volume"
+    "title": "What we have built since early 2026",
+    "acresValue": "10 acres",
+    "acres": "of land bought, prepared and fenced",
+    "seedlings": "moringa seedlings planted",
+    "funded": "secured, {{share}}% of the first year",
+    "trainingValue": "Aug 2026",
+    "training": "First cohort in training"
+  },
+  "progressSection": {
+    "kicker": "Progress on the ground",
+    "title": "What took shape in 2026",
+    "lead": "The farm is not a statement of intent; construction is under way. The milestones of our first year in Hademu, Kaloleni.",
+    "ongoing": "In progress",
+    "upcoming": "Planned",
+    "items": {
+      "founding": {
+        "date": "January 2026",
+        "title": "Association founded",
+        "text": "Mimea Impact is founded in Adliswil (ZH) and granted tax exemption. Donations are tax-deductible in Switzerland."
+      },
+      "sowing": {
+        "date": "April 2026",
+        "title": "Sowing and nursery",
+        "text": "About 2'500 moringa seedlings are sown and raised."
+      },
+      "land": {
+        "date": "May to July 2026",
+        "title": "Land, preparation, fence",
+        "text": "The Vuka Mama Initiative acquires 10 acres (about 40'000 m²) in Hademu. The land is prepared, fenced and connected, a first building with rainwater harvesting goes up and a local team is hired."
+      },
+      "planting": {
+        "date": "August 2026",
+        "title": "Planting out and biogas",
+        "text": "About 2'000 strong seedlings are planted out and a demonstration biodigester is built."
+      },
+      "training": {
+        "date": "August 2026",
+        "title": "The first cohort starts the course",
+        "text": "Single mothers from the surrounding villages begin the six-month training course. Their first task: making an organic neem-based pesticide by hand."
+      },
+      "buildout": {
+        "date": "Autumn 2026",
+        "title": "Building the farm facilities",
+        "text": "Processing, bakery and kitchen as well as the training area are being built step by step."
+      },
+      "funding": {
+        "date": "November 2026",
+        "title": "{{secured}} secured",
+        "text": "{{share}}% of the first year is funded, thanks to the FAIRster Foundation, Staub Kaiser Stiftung, Stiftung Nau Mai and Stiftung Katharina und Tyge Clemmensen."
+      },
+      "harvest": {
+        "date": "Q1 2027",
+        "title": "First harvest",
+        "text": "The first moringa harvest of the Vuka Mama Farm is planned for early 2027."
+      }
+    }
+  },
+  "reelsSection": {
+    "kicker": "@mimea_impact",
+    "title": "Live from the field",
+    "lead": "Short videos from Hademu, with Esther and the women of the Learning Farm. Tap to play, with sound.",
+    "cta": "Follow on Instagram",
+    "close": "Close",
+    "previous": "Previous video",
+    "next": "Next video"
   },
   "trust": {
     "title": "Trust Signals",
     "nonprofit": "Recognised as charitable and tax-exempt",
     "transparency": "Full transparency: annual reports and budgets",
-    "partners": "Partners"
+    "donors": "Our funders",
+    "implementation": "Implementation on the ground"
   },
   "projects": {
-    "title": "Our Projects"
+    "lernfarm": {
+      "title": "The Vuka Mama Learning Farm",
+      "tagline": "A farm that trains single mothers in organic farming, nutrition and entrepreneurship year after year, and provides the infrastructure for an income of their own.",
+      "heroSubtitle": "A farm that trains: ten acres of organic moringa with its own processing and training site.",
+      "targetGroup": "30 single mothers a year, about 90 by the end of 2028",
+      "timeframe": "Built 2026 to 2028, self-sustaining from 2029",
+      "fundingNeed": "CHF 150'000 over three years",
+      "challengeTitle": "Hademu: great need, little help",
+      "challenge": "The dry hinterland of Kilifi County is barely developed economically and largely overlooked by aid organisations. The semi-arid climate allows little vegetable growing; diets rely on nutrient-poor maize porridge, and women carry the responsibility for it. More than 30% of children under five are chronically malnourished, and 47.5% of women live below the poverty line.",
+      "whatTitle": "Learning by producing",
+      "what": "The Vuka Mama Farm is both a productive farm and a place of training. Fields, biodigester, bakery and processing machines serve to train single mothers. True to the principle of “access instead of handover”, the farm stays professionally managed and the community gains lasting access to the facilities. Part of the production is exported and funds operations, maintenance and the yearly training courses.",
+      "method": {
+        "title": "The approach: inform, train, empower",
+        "steps": [
+          {
+            "title": "Inform",
+            "text": "We reach out to the villages and work with the neighbouring schools and the health centre. Together with the communities, we select the participants."
+          },
+          {
+            "title": "Train",
+            "text": "Groups of 15 single mothers, about six months, three days a week on the farm. Two groups a year, about 30 women annually."
+          },
+          {
+            "title": "Empower",
+            "text": "Graduates gain lasting access to raw materials, processing machines, the bakery and eatery, and quality control. Knowledge becomes income."
+          }
+        ],
+        "modulesTitle": "Five course modules",
+        "modules": [
+          "Nutrition basics: what children and adults need, and why",
+          "Moringa growing: planting, care and harvest, organic and following permaculture principles",
+          "Recipes and processing: nourishing food for people, feed for animals",
+          "Biological cycles: biodigester, biogas and organic fertiliser instead of chemicals and fossil energy",
+          "Entrepreneurship: how to build a small business, and which business models work locally"
+        ]
+      },
+      "componentsTitle": "Three areas of impact",
+      "components": [
+        {
+          "title": "Child nutrition",
+          "text": "Trained women cook with the farm's produce. Through the bakery and kitchen, several hundred children and families receive fortified maize flour, baked goods and meals; moringa powder makes nutrients available all year round."
+        },
+        {
+          "title": "Women's empowerment",
+          "text": "About 30 single mothers a year earn a regular income of their own through the farm's facilities after training: in producer groups, in the eatery or with micro-businesses of their own."
+        },
+        {
+          "title": "Climate resilience",
+          "text": "A farm run organically from the start, solar power with battery storage, biodigesters on the farm and in households, lasting tree cover and fuel briquettes instead of firewood."
+        }
+      ],
+      "resultsTitle": "Already achieved",
+      "results": [
+        "10 acres of land (about 40'000 m²) bought, prepared and fenced",
+        "First structures built: storehouse, water tanks, demonstration biodigester",
+        "About 2'000 seedlings planted, local team hired",
+        "The first group of single mothers has started training"
+      ],
+      "budgetTotalLabel": "Total build-up",
+      "budget": {
+        "basis": "Basic infrastructure: processing hall (about 400 m²), living and office unit, worker housing, water storage and irrigation, backup power",
+        "kinder": "Child nutrition: bakery and kitchen unit, drying and mill for leaf powder and fortified maize flour",
+        "frauen": "Women's empowerment: oil press, packaging and quality control, covered training area",
+        "klima": "Climate resilience: solar system and battery storage, biodigester, organic certification",
+        "programm": "Programme: yearly courses and trainings, training materials, awareness raising",
+        "pm": "Project management: site, construction and programme management, monitoring and reporting",
+        "reserve": "Contingency reserve (about 7%)"
+      },
+      "budgetNote": "The funding covers the build-up only. A detailed budget is available on request.",
+      "tiers": {
+        "lead": {
+          "label": "Lead gift",
+          "text": "you lay the foundation: the farm's complete basic infrastructure (processing hall, housing, water and backup power) or a whole year of construction."
+        },
+        "area": {
+          "label": "Impact area",
+          "text": "you build an entire impact area, for example all of child nutrition (bakery, kitchen, drying and mill) or the farm's off-grid energy supply."
+        },
+        "facility": {
+          "label": "Facility",
+          "text": "you fund a complete facility, such as the bakery and kitchen unit or water storage and irrigation."
+        },
+        "year": {
+          "label": "Training year",
+          "text": "you make a whole training year possible with two groups and 30 women, or the farm's organic certification."
+        }
+      }
+    },
+    "muetter": {
+      "title": "Support for single mothers in training",
+      "tagline": "School fees for the children, food and psychological support, so the women can complete their training on the Learning Farm.",
+      "heroSubtitle": "So that not only those who can afford it learn, but precisely those who need it most.",
+      "targetGroup": "30 mothers and 60 children a year",
+      "timeframe": "Three years, 2027 to 2029",
+      "fundingNeed": "CHF 42'440 a year (CHF 133'790 over three years)",
+      "challengeTitle": "Many want to. Few can stay.",
+      "challenge": "A single mother in Hademu lives on day labour: what she earns in the morning, she spends in the evening. A day on the farm is a day without food and without school fees. For the first group, 123 women showed interest, 46 signed up and 9 take part regularly today. Not for lack of motivation: they had to go back to work. On top of this comes a silent distress that hardly anyone talks about, and there is no psychological support in the region.",
+      "whatTitle": "What the project does",
+      "what": "The project does not fund training. It makes sure that the women trained on the Learning Farm can afford to stay. Support is tied to attendance, given without cash and ends after the transition term: a bridge, not a replacement.",
+      "componentsTitle": "Three services so the women can stay",
+      "components": [
+        {
+          "title": "School guarantee",
+          "text": "School fees, books, materials, uniform and shoes for up to two children, for two terms during training and one transition term afterwards. Paid directly to the school."
+        },
+        {
+          "title": "Food basket",
+          "text": "For every training day, a basket for the mother and her children: grain, beans, oil and fresh vegetables, plus moringa once the farm harvests. Based on the attendance list signed daily."
+        },
+        {
+          "title": "Psychological support",
+          "text": "A professional visits the group two days a month, in group sessions and one-to-one. Women at risk are identified early; an emergency fund covers acute cases."
+        }
+      ],
+      "resultsTitle": "What we measure",
+      "results": [
+        "Course completion rate: at least 85% (about 20% today)",
+        "Children attending school regularly: at least 95%",
+        "Own income six months after completion: at least 60%",
+        "Access to psychological support: 100% (no service in the region today)"
+      ],
+      "budgetTotalLabel": "Total per year (30 women, 60 children)",
+      "budget": {
+        "school": "School guarantee: 60 children × 1 school year",
+        "food": "Food baskets: 1'980 training days",
+        "psy": "Psychological support incl. emergency fund",
+        "monitoring": "Implementation and monitoring",
+        "reserve": "Reserve (5% of direct services)"
+      },
+      "budgetNote": "86% of the budget goes directly to the families. 2028 and 2029 with 5% inflation: CHF 44'560 and CHF 46'790.",
+      "tiers": {
+        "full": {
+          "label": "Full year",
+          "text": "you carry a whole year: two groups, 30 single mothers who complete their training, and 60 children who go to school for a year."
+        },
+        "school": {
+          "label": "School guarantee",
+          "text": "you keep 60 children in school for a year while their mothers train."
+        },
+        "food": {
+          "label": "Food",
+          "text": "you make sure there is food on the table every training day: 1'980 food baskets."
+        },
+        "psy": {
+          "label": "Support",
+          "text": "you make a year of psychological support possible for all participants: the first service of its kind in the region."
+        }
+      }
+    }
   },
   "projectsPage": {
     "title": "Our Projects",
-    "programLabel": "Moringa Circular Economy Programme · Kilifi County, Kenya",
-    "lead": "One programme, five independent projects. Each stands on its own and can be funded individually or together.",
-    "intro": "In Kilifi County on the Kenyan coast, Mimea Impact is building a holistic livelihoods programme centred on the Moringa plant. Rather than one single large project, we have structured the programme into five clearly defined projects. This lets foundations take on a whole project while private donors can contribute any amount.",
-    "povertyNote": "Kilifi County is one of the poorest regions in Kenya, even by African standards. Contrary to a common assumption, Kenya is not a wealthy country, and poverty here runs deep.",
-    "chooseTitle": "Choose a project",
-    "chooseText": "Each project shows transparently what it costs, whom it reaches and what it achieves.",
-    "cardTargetGroup": "Target group",
-    "cardTimeframe": "Timeframe",
-    "cardBudget": "Funding needed",
+    "programLabel": "Vuka Mama Learning Farm · Hademu, Kilifi County, Kenya",
+    "lead": "A farm that trains, and a project that makes sure the women who need it most can stay.",
+    "intro": "In Hademu, Kilifi County, we are building the Vuka Mama Learning Farm together with the Vuka Mama Initiative: ten acres of organic moringa with an off-grid processing and training site. Groups of 15 single mothers complete a six-month course that leads from nutrition through growing and processing to a small business of their own.",
+    "povertyStats": [
+      {
+        "value": "> 30%",
+        "label": "of children under five are chronically malnourished"
+      },
+      {
+        "value": "47.5%",
+        "label": "of women live below the poverty line"
+      },
+      {
+        "value": "1 in 3",
+        "label": "households is headed by a woman"
+      }
+    ],
+    "povertyNote": "Kilifi County is one of Kenya's poorest regions. The semi-arid hinterland around Hademu is largely overlooked by aid organisations.",
+    "featuredLabel": "Main project",
+    "overThreeYears": "over three years",
+    "perYear": "per year",
+    "fundedShare": "First year {{share}}% funded",
+    "securedOf": "{{secured}} of {{need}}",
+    "complementaryTitle": "Complementary project",
+    "complementaryText": "It complements the Learning Farm proposal and funds only what is additionally needed; nothing is funded twice.",
     "learnMore": "View project",
-    "provenTitle": "Not an experiment, but proven",
-    "provenText": "All five projects have already been developed, tested and successfully implemented in Kilifi County under the World Bank programme KEMFSED. Our local implementation partner is the women-led Vuka Mama Initiative. Mimea Impact's project lead is regularly on site and has personally verified their effectiveness.",
-    "farmTitle": "The shared foundation",
-    "farmText": "All projects build on a 10-acre (4-hectare) community farm in Kwademu, Kaloleni. The land belongs to the local partner and stays permanently in her hands. A shared processing centre links the projects into a circular economy: every by-product becomes the raw material for the next step.",
-    "budgetTitle": "How the overall programme breaks down",
-    "budgetNote": "Total budget CHF 150'000 over 24 months. A detailed line-item budget is available on request.",
-    "budgetProject": "Project",
-    "budgetAmount": "Budget",
-    "budgetShare": "Share",
-    "budgetTotal": "Overall programme",
-    "mgmtNote": "On-site programme coordination, monitoring, financial reporting and quality assurance."
-  },
-  "packages": {
-    "kinderernaehrung": {
-      "title": "Child Nutrition",
-      "tagline": "Moringa leaf powder against malnutrition in children.",
-      "heroSubtitle": "Nutrient-rich Moringa flour for children and mothers in Kilifi.",
-      "targetGroup": "3 CIGs (~75 households), 200+ households via distribution",
-      "timeframe": "Pilot operation within 3 months",
-      "challengeTitle": "The problem",
-      "challenge": "More than 30% of children under five in Kilifi County suffer from chronic malnutrition, with acute deficiencies in iron, zinc and vitamin A. Affordable, nutrient-rich food is scarce.",
-      "whatTitle": "What the project does",
-      "what": "Moringa leaf powder is rich in iron, zinc, vitamin A, calcium and protein. It is added to maize flour (Ugali), the daily staple food. The enriched flour is distributed in affordable sachets through schools, health stations, community health workers and local vendors. Three Community Interest Groups (around 75 households) are directly involved as Moringa suppliers.",
-      "resultsTitle": "What your funding achieves",
-      "results": [
-        "A reliable supply of affordable, nutrient-rich food supplements for children and mothers",
-        "Goal: reducing the prevalence of anaemia by 20% within 18 months",
-        "Income opportunities for smallholder Moringa producers",
-        "A scalable model that can be transferred to other regions facing food insecurity"
-      ]
-    },
-    "frauenfoerderung": {
-      "title": "Women's Empowerment",
-      "tagline": "A women-led workshop for traditional care products made from Moringa.",
-      "heroSubtitle": "Independent income and entrepreneurial skills for 40 women.",
-      "targetGroup": "40 women from several CIGs",
-      "timeframe": "Production within 6 months (from month 18)",
-      "challengeTitle": "The problem",
-      "challenge": "47.5% of women in rural Kilifi live below the poverty line. They carry the main responsibility for the family yet have only limited access to their own income and vocational training.",
-      "whatTitle": "What the project does",
-      "what": "A women-led production workshop makes soaps, body oils, balms and traditional care products based on Moringa seed oil (Ben oil), a high-quality, skin-nourishing raw material. The women are trained in oil extraction, soap making, quality control, packaging and business management. The products are sold through local markets, tourism shops along the Kilifi County coast and community networks.",
-      "resultsTitle": "What your funding achieves",
-      "results": [
-        "40 women trained in production and business management",
-        "A sustainable income source of KES 5'000 to 10'000 in additional monthly income per participant",
-        "Affordable natural body-care products for the local population",
-        "A women's cooperative with its own bookkeeping"
-      ]
-    },
-    "tierfutter": {
-      "title": "Circular Animal Feed",
-      "tagline": "Moringa by-products become protein-rich animal feed.",
-      "heroSubtitle": "Nothing is wasted: residues become valuable feed.",
-      "targetGroup": "2 CIGs (around 50 livestock-keeping households)",
-      "timeframe": "Production within 4 months",
-      "challengeTitle": "The problem",
-      "challenge": "Moringa processing generates substantial by-products: around 2'800 kg in the first year and over 5'000 kg from the third year, roughly 70% of the entire dry harvest. Left unused, this would be pure waste.",
-      "whatTitle": "What the project does",
-      "what": "Instead of disposing of this biomass, it is processed into protein-rich feed pellets, blended at a ratio of 25 to 35% with locally abundant coconut and cassava waste. The result is affordable, high-quality feed for the region.",
-      "resultsTitle": "What your funding achieves",
-      "results": [
-        "Waste-free processing: all Moringa by-products are turned into valuable feed",
-        "Feed costs reduced by 30 to 40% compared with imported concentrates",
-        "Improved yields in poultry, dairy cattle and fish farming",
-        "Less environmental pressure through extensive grazing"
-      ]
-    },
-    "baeckerei": {
-      "title": "Community Bakery",
-      "tagline": "A bakery running on biogas instead of charcoal, run by 30 women.",
-      "heroSubtitle": "Moringa bread from renewable energy, powered by a women's group.",
-      "targetGroup": "1 self-help group (30 women), around 200 households through sales",
-      "timeframe": "Operating within 4 months",
-      "challengeTitle": "The problem",
-      "challenge": "Widespread charcoal production for cooking fuel drives deforestation and threatens fragile coastal ecosystems. At the same time, women lack viable sources of income.",
-      "whatTitle": "What the project does",
-      "what": "A community bakery produces Moringa-enriched bread, Mandazi and Chapati. Its main fuel is biogas from the processing centre's biogas plant, so charcoal becomes unnecessary. A self-help group of 30 women runs the bakery and is trained in production, food hygiene, costing and sales. It is a proven model from the KEMFSED programme.",
-      "resultsTitle": "What your funding achieves",
-      "results": [
-        "30 women run an economically viable bakery that serves around 200 households daily",
-        "The biogas oven replaces charcoal and thus protects the coastal forests",
-        "Organic fertiliser (\"bio-slurry\") is produced as a by-product and distributed to outgrower farmers",
-        "An estimated CO₂ reduction of 2 to 4 tonnes per year"
-      ]
-    },
-    "bioanbau": {
-      "title": "Organic Farming",
-      "tagline": "Organic certification for 50 women and men farmers.",
-      "heroSubtitle": "Higher prices and transferable knowledge through certified organic farming.",
-      "targetGroup": "50 outgrower farmers in 3 CIGs",
-      "timeframe": "Certification within 12 months",
-      "challengeTitle": "The problem",
-      "challenge": "Smallholder farmers sell their raw products to middlemen at rock-bottom prices. Without certification and expertise, they remain at the bottom of the value chain.",
-      "whatTitle": "What the project does",
-      "what": "The project trains smallholder farmers in organic farming methods and prepares them for group organic certification through an internal control system (ICS). The training covers soil management, composting, chemical-free pest control, bookkeeping and quality assurance. Once certified, the farmers can supply organic Moringa leaves and apply the same methods to other crops.",
-      "resultsTitle": "What your funding achieves",
-      "results": [
-        "50 farmers trained in organic farming methods",
-        "Group organic certification with a price premium of 15 to 25% for certified organic Moringa",
-        "Transferable skills that go beyond Moringa",
-        "An internal control system for traceability and quality assurance"
-      ]
-    },
-    "programm": {
-      "title": "Programme Management & Impact Measurement",
-      "tagline": "Coordination, monitoring and transparent reporting.",
-      "heroSubtitle": "So that every franc arrives where it is meant to make a difference.",
-      "targetGroup": "The entire programme",
-      "timeframe": "Across the full 24-month duration",
-      "challengeTitle": "Why this matters",
-      "challenge": "Impact does not happen by itself. It requires on-site coordination, careful measurement and honest reporting to funders.",
-      "whatTitle": "What this covers",
-      "what": "On-site programme coordination, monitoring and evaluation, financial reporting and quality assurance. The project lead is present in Kilifi County regularly and for extended periods, working side by side with the Vuka Mama team. All international payments are subject to the four-eyes principle.",
-      "resultsTitle": "What your funding achieves",
-      "results": [
-        "Direct steering and quality control on site rather than from afar",
-        "Reporting based on personal observation",
-        "Dual authorisation of all international payments (four-eyes principle)",
-        "Impact measurement against clear indicators"
-      ]
-    }
-  },
-  "packageDetail": {
-    "backToProjects": "All projects",
-    "location": "Location",
-    "commonLocation": "Kilifi County, Kenya",
-    "targetGroup": "Target group",
-    "timeframe": "Timeframe",
-    "fundingNeed": "Funding needed",
-    "sharedTitle": "Part of a proven programme",
-    "sharedText": "This project is part of the Moringa Circular Economy in Kilifi County. It is implemented together with the women-led Vuka Mama Initiative and proven under the World Bank programme KEMFSED.",
-    "ctaTitle": "Support this project",
-    "ctaText": "Foundations can take on the whole project, while private donors can contribute any amount.",
-    "ctaButton": "Donate now",
-    "otherProjects": "More projects"
+    "yearsTitle": "Needs fall, impact grows",
+    "yearsText": "Building the Learning Farm costs CHF 150'000, spread over three years. Most of it falls in the first year; after that, the need drops quickly.",
+    "colYear": "Year",
+    "colFocus": "Focus",
+    "colNeed": "Need",
+    "colStatus": "Status",
+    "focus2026": "Basic infrastructure and processing line",
+    "focus2027": "Energy, bakery and kitchen, programme expansion",
+    "focus2028": "Programme and organic certification",
+    "statusSecured": "{{amount}} secured",
+    "statusOpen": "open",
+    "total": "Total",
+    "selfSustaining": "From 2029 the farm sustains itself: the offtake partner buys the exportable harvest at fair prices reviewed every year, and the proceeds flow back into operations and training.",
+    "partnersTitle": "Carried by three partners with clearly separate roles",
+    "partners": [
+      {
+        "name": "Mimea Impact",
+        "text": "Applicant and trustee. Funds the charitable components, disburses under the four-eyes principle, checks all receipts and reports to funders."
+      },
+      {
+        "name": "Vuka Mama Initiative",
+        "text": "Owner of the land and farm, runs operations on site. Led by Esther Mrabu, with more than 15 years of experience from projects such as the World Bank KEMFSED programme."
+      },
+      {
+        "name": "nuujai Botanicals AG",
+        "text": "Commercial partner: buys the exportable moringa harvest long-term at fair prices reviewed every year, without owning land or facilities. Fabrice Volken is also the founder of nuujai."
+      }
+    ]
   },
   "about": {
     "title": "About Mimea Impact",
-    "intro": "Mimea Impact is a Swiss non-profit association founded in 2026, dedicated to sustainable development in East Africa. We believe in an integrated approach that combines community development, food security, nature conservation and climate resilience.",
-    "introText": "Our work is guided by scientific principles, strong local ownership and full transparency. We work closely with local communities, academic institutions and partner organisations to create sustainable and measurable impact.",
+    "intro": "Mimea Impact is a Swiss nonprofit association based in Adliswil (ZH), founded in January 2026 and tax-exempt. Our goal is livelihoods in Kilifi County, Kenya, that withstand climate change.",
+    "introText": "We write the proposals, fund the impact, support implementation on the ground and report to our funders. The association is run by volunteers: project lead Fabrice Volken works without pay and travels to Hademu about every two months; his travel costs are borne by the commercial partner, not by donations.",
     "mission": "Mission & Vision",
-    "missionText": "Our mission is to support local entrepreneurship and livelihoods through activities related to Moringa and other local plant crops. We combine these economic opportunities with essential environmental goals: preserving biodiversity and reducing conflicts between communities and wildlife.",
+    "missionText": "Together with the Vuka Mama Initiative, we are building the Vuka Mama Learning Farm in Hademu: a farm that trains single mothers in organic farming, nutrition and entrepreneurship and provides the infrastructure to build livelihoods of their own. Charitable funds build the farm; sales of its produce then carry operations and training. From 2029 the farm is set to sustain itself.",
     "values": "Our Values",
     "value1": "Non-profit & Selflessness",
     "value2": "Local Ownership",
@@ -199,7 +318,7 @@
       "member2Role": "Board member"
     },
     "team": "Team on the Ground",
-    "teamIntro": "Our team on the ground combines academic expertise with deep local knowledge for effective and culturally appropriate implementation.",
+    "teamIntro": "Project management in Switzerland and leadership on the ground work side by side. Fabrice Volken and Esther Mrabu met in late 2025 on moringa projects of the World Bank KEMFSED programme in the Watamu area.",
     "teamMember1": {
       "name": "Fabrice Volken, MSc ETH",
       "role": "Project Lead",
@@ -207,8 +326,8 @@
     },
     "teamMember2": {
       "name": "Esther Mrabu",
-      "role": "Director, Vuka Mama Initiative",
-      "bio": "Esther Mrabu has 14 years of experience in Kilifi County, including in organic Moringa farming, outgrower support and microfinance training. She leads the Vuka Mama Initiative (\"Rise up, Mother\" in Swahili), a women-led organisation that managed Moringa production on the ground in the World Bank project KEMFSED."
+      "role": "Founder and director, Vuka Mama Initiative",
+      "bio": "Esther Mrabu has supported projects in Kilifi County for more than 15 years, including the moringa projects of women’s groups in the World Bank KEMFSED programme. She founded the Vuka Mama Initiative (“Vuka Mama”, Swahili for “Stand up, mother”), which owns the Learning Farm and runs operations on site. Esther personally accompanies every training group."
     },
     "legal": "Legal Form",
     "legalText": "Association under Art. 60 ff. Swiss Civil Code | Headquarters: Adliswil, Zurich | Recognised as charitable and tax-exempt"
@@ -344,5 +463,44 @@
       "swiss": "Based in Switzerland",
       "transparent": "Transparent & accountable"
     }
+  },
+  "mimeaName": {
+    "kicker": "Our name",
+    "title": "Mimea means “plants”",
+    "text1": "Mimea is Swahili for “plants”. Our name is our approach: we use plants to create social impact.",
+    "text2": "A single plant can achieve a lot. Moringa thrives on dry soils and yields leaves all year round that rank among the most nutritious plant foods there are. Its leaves, seeds and residues become leaf powder, oil, baked goods, animal feed, fertiliser and biogas. Those who learn to grow and process plants feed their families better and build an income of their own.",
+    "text3": "This links three things that belong together: healthy food for children, economic independence for women, and protection of the soils everything grows on. Plants are not a means to an end, they are the core of our work: they regrow, stay local and belong to the people who tend them.",
+    "pillars": [
+      {
+        "title": "Nourish",
+        "text": "Nutrient-rich plants such as moringa against child malnutrition."
+      },
+      {
+        "title": "Empower",
+        "text": "Growing and processing as a craft that becomes an income of one's own."
+      },
+      {
+        "title": "Preserve",
+        "text": "Organic farming, trees and biogas protect soils and forests."
+      }
+    ],
+    "more": "More about Mimea Impact"
+  },
+  "projectDetail": {
+    "backToProjects": "All projects",
+    "location": "Location",
+    "commonLocation": "Hademu, Kaloleni, Kilifi County, Kenya",
+    "targetGroup": "Target group",
+    "timeframe": "Timeframe",
+    "fundingNeed": "Funding need",
+    "budgetTitle": "Budget",
+    "budgetArea": "Area",
+    "tiersTitle": "What your contribution achieves",
+    "tiersNote": "Every contribution is welcome, in any amount, and can be allocated to a specific area on request. We report on implementation and impact accordingly.",
+    "complementNote": "This project complements the proposal “The Vuka Mama Learning Farm”. Training, farm and facilities are covered by the main project; only what is additionally needed is funded here. Nothing is funded twice.",
+    "ctaTitle": "Support this project",
+    "ctaText": "Foundations can take on a whole project or area, private donors can contribute any amount. Donations are tax-deductible in Switzerland.",
+    "ctaButton": "Donate now",
+    "otherProjects": "Other projects"
   }
 }

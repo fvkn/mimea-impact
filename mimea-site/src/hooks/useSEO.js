@@ -16,7 +16,7 @@ const useSEO = () => {
 
       // Default meta
       let meta = {
-        title: t('hero.title') || 'Mimea Impact',
+        title: `Mimea Impact | ${t('hero.title')}`,
         description: t('hero.subtitle') || ''
       };
 
@@ -29,9 +29,9 @@ const useSEO = () => {
         meta.description = t('projectsPage.lead') || '';
       } else if (location.pathname.startsWith('/projects/')) {
         const slug = location.pathname.split('/')[2];
-        const title = t(`packages.${slug}.title`);
-        meta.title = title && !title.startsWith('packages.') ? `${title} | Mimea Impact` : `${t('nav.projects')} | Mimea Impact`;
-        meta.description = t(`packages.${slug}.tagline`) || '';
+        const title = t(`projects.${slug}.title`);
+        meta.title = title && !title.startsWith('projects.') ? `${title} | Mimea Impact` : `${t('nav.projects')} | Mimea Impact`;
+        meta.description = t(`projects.${slug}.tagline`) || '';
       } else if (location.pathname === '/support') {
         meta.title = `${t('nav.support')} | Mimea Impact`;
       } else if (location.pathname === '/contact') {
