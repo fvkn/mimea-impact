@@ -8,7 +8,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.mimea-impact.ch/?lang=de"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.mimea-impact.ch/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.mimea-impact.ch/"/>
-    <lastmod>2026-07-09</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -19,7 +19,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.mimea-impact.ch/about?lang=de"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.mimea-impact.ch/about?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.mimea-impact.ch/about"/>
-    <lastmod>2026-07-09</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -30,42 +30,21 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://www.mimea-impact.ch/projects?lang=de"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.mimea-impact.ch/projects?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.mimea-impact.ch/projects"/>
-    <lastmod>2026-07-09</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://www.mimea-impact.ch/projects/kinderernaehrung</loc>
-    <lastmod>2026-07-09</lastmod>
+    <loc>https://www.mimea-impact.ch/projects/lernfarm</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://www.mimea-impact.ch/projects/frauenfoerderung</loc>
-    <lastmod>2026-07-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://www.mimea-impact.ch/projects/tierfutter</loc>
-    <lastmod>2026-07-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://www.mimea-impact.ch/projects/baeckerei</loc>
-    <lastmod>2026-07-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://www.mimea-impact.ch/projects/bioanbau</loc>
-    <lastmod>2026-07-09</lastmod>
+    <loc>https://www.mimea-impact.ch/projects/muetter</loc>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
